@@ -38,7 +38,7 @@ If you want to run the application from the source code, you need to have Python
 
 1.  **Clone the repository:**
     ```bash
-    git clone <repository-url>
+    git clone https://github.com/criix23/Work-Time-Calculator.git
     cd Arbeitszeitsrechner
     ```
 
